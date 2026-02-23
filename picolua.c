@@ -20,6 +20,9 @@
 #include "corelua.h"
 
 int main() {
+	// Explicitly set the system clock. Needed for the SD-card to work
+	set_system_mhz(150);
+
 	lcd_init();
 	keyboard_init();
 	stdio_picocalc_init(); 
